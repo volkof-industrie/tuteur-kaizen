@@ -1,0 +1,7 @@
+# Données d'apprentissage générées par l'utilisateur (ne pas publier)
+apprentissage/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
